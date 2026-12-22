@@ -1,6 +1,6 @@
 {
-  "version": "1.6.0",
-  "notes": "Power plant failure alarm, and the health bar is now labelled ship health",
-  "app_sha256": "abe6fea7809357d84e157b0888f21baad1cd572525869e7ce35efb56ee5de29b",
+  "version": "1.7.0",
+  "notes": "What's new, in one line",
+  "app_sha256": "ae512c070779ec0ce6c3ef71346d49dccc0398c521b8b994d22da059688e9b08",
   "exe_sha256": "58608b69e02aa3a8ed7210c20a822e59e767e7ccd7543de5dd39fcec6eb14111"
 }
