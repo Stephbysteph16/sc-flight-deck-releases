@@ -1,6 +1,6 @@
 {
-  "version": "1.3.0",
-  "notes": "Update button for small versions, major versions install by themselves",
-  "app_sha256": "e290460fd47a003a6555a9de67d92fe8c197f4de09f754fcbd1e19f44fec7106",
+  "version": "1.4.0",
+  "notes": "Publish on version tags, new versions install by themselves",
+  "app_sha256": "c6d18072d1c65b3dbda095fa01b0a75b4851564f95d05b13979565d737bd4341",
   "exe_sha256": "58608b69e02aa3a8ed7210c20a822e59e767e7ccd7543de5dd39fcec6eb14111"
 }
