@@ -3,7 +3,7 @@
 Live Star Citizen telemetry on a CORSAIR XENEON EDGE, any spare monitor or a browser, plus a stats dashboard.
 For Windows and Star Citizen Alpha 5.0 or later. Free.
 
-## [⬇ Download SC Flight Deck](https://github.com/Stephbysteph16/sc-flight-deck-releases/raw/main/SC-Flight-Deck.zip)
+## [⬇ Download SC Flight Deck](https://github.com/Stephbysteph16/sc-flight-deck-releases/releases/latest/download/SC-Flight-Deck.zip)
 
 ![Flight view](images/widget-flight.png)
 
@@ -32,7 +32,7 @@ It reads the game's local telemetry and `Game.log`, and keeps your stats on your
 to check this page for updates and download them. It never controls the game. `Install.bat` adds three lines to the game's
 `user.cfg` (after backing it up) and sets the Windows variable `GRPC_CLIENT_SERVER_ENABLED`.
 
-**Limits:** the game sends one overall ship health number, shown as "Hull armor", and no ammo or target info. A game update may
+**Limits:** the game sends one overall ship health number, shown as "Ship health", and no ammo or target info. A game update may
 break some values until Flight Deck is updated.
 
 **Questions or problems:** open an issue on this page.
