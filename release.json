@@ -1,6 +1,6 @@
 {
-  "version": "1.2.1",
-  "notes": "Automatic updates",
-  "app_sha256": "3cfdd894388a3463d3390b386b9428280431eef33fb5a392904bc569ffe28116",
+  "version": "1.2.2",
+  "notes": "MIT License added",
+  "app_sha256": "20b59f355c338335ad9bf53c640641891c07f85618a5a2842d489390815c0312",
   "exe_sha256": "58608b69e02aa3a8ed7210c20a822e59e767e7ccd7543de5dd39fcec6eb14111"
 }
