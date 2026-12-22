@@ -15,11 +15,11 @@ For Windows and Star Citizen Alpha 5.0 or later. Free.
    one in the app under Settings.
 
 ## Updates
-Flight Deck updates itself. It downloads a new version in the background and uses it the next time you open the app. Your
-settings and stats are kept. You can turn this off in the app's Settings.
+The app's Control page shows when a new version is out. Press **Update** to get it. Major versions (like 2.0) download by
+themselves. Either way, the new version starts the next time you open the app, and your settings and stats are kept.
 
 **Coming from 1.0.0 or 1.0.1?** Quit the app, download the zip above and unzip it over your current folder once. After that,
-updates are automatic.
+you can update from the app.
 
 ## Screenshots
 Made-up demo data.
