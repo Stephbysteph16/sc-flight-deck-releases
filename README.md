@@ -38,8 +38,8 @@ break some values until Flight Deck is updated.
 **Questions or problems:** open an issue on this page.
 
 ## License
-SC Flight Deck is released under the [MIT License](LICENSE). That doesn't cover other people's work: the Star Citizen telemetry
-schema in `proto` stays under RSI's own terms (`proto/LICENSE-RSI.txt`), which only allow free, non-commercial Star Citizen
-projects.
+All rights reserved, free for personal use. Please share the link to this page, not the files. See [LICENSE](LICENSE).
+Versions 1.2.2 to 1.7.0 were published under the MIT License and stay under it. The Star Citizen telemetry schema in `proto` is
+under RSI's own terms, included in the download.
 
 This is an unofficial fan project, not endorsed or supported by RSI or Cloud Imperium Games.

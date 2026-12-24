@@ -1,6 +1,6 @@
 {
-  "version": "1.7.0",
-  "notes": "What's new, in one line",
-  "app_sha256": "ae512c070779ec0ce6c3ef71346d49dccc0398c521b8b994d22da059688e9b08",
+  "version": "1.8.0",
+  "notes": "Shows each shield side on big ships, clearer health and shield colors, and stats and passphrase that stay saved",
+  "app_sha256": "4904c25bd758b770a5ad814cb049a6c7cdb16aa5640b4ea4bb1f364ddf766cc2",
   "exe_sha256": "58608b69e02aa3a8ed7210c20a822e59e767e7ccd7543de5dd39fcec6eb14111"
 }
